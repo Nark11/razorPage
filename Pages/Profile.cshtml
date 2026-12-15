@@ -1,0 +1,59 @@
+﻿@page "/"
+@{
+    ViewData["Title"] = "Profile";
+}
+
+<link rel="stylesheet" href="~/css/profile.css" asp-append-version="true"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet"/>
+
+<div class="row justify-content-center">
+    <div class="col-12 col-md-10 col-lg-8">
+        <div class="card profile-card shadow-sm">
+            <div class="profile-banner"></div>
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <div class="col-12 col-md-4 text-center">
+                        <img src="~/images/joel.jpg" alt="joel" class="profile-photo"/>
+                    </div>
+                    <div class="col-12 col-md-8 text-center text-md-start mt-3 mt-md-0">
+                        <h2 class="mb-0">Joel Hector Rosaroso</h2>
+                        <p class="text-muted">BSIT Student</p>
+                        <p>
+                            I enjoy building web apps and learning about cybersecurity.
+                            I can cook and clean.
+                            I can treat you better.
+                        </p>
+                    </div>
+                </div>
+                <hr/>
+                <div class="row">
+                    <div class="col-12 col-md-6 mb-3">
+                        <h5>Contact</h5>
+                        <ul class="list-unstyled mb-0">
+                            <li><strong>Cellphone Number:</strong> 0991 435 9117</li>
+                            <li><strong>Email:</strong> joelhectorrosaroso35@gmail.com</li>
+                            <li><strong>Location:</strong> Dr. Jose Rizal St., Pob. 1, Carcar City, Cebu, Philippines</li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-md-6 mb-3">
+                        <h5>Skills</h5>
+                        <span class="badge bg-primary me-1 mb-1">C#</span>
+                        <span class="badge bg-primary me-1 mb-1">ASP.NET Core</span>
+                        <span class="badge bg-primary me-1 mb-1">HTML</span>
+                        <span class="badge bg-primary me-1 mb-1">CSS</span>
+                        <span class="badge bg-primary me-1 mb-1">Python</span>
+                        <span class="badge bg-primary me-1 mb-1">Cybersecurity</span>
+                        <span class="badge bg-primary me-1 mb-1">SysAdmin</span>
+                        <span class="badge bg-primary me-1 mb-1">Linux & Windows</span>
+                    </div>
+                </div>
+                <div class="d-grid d-sm-flex gap-2 justify-content-sm-center mt-2">
+                    <a href="mailto:joelhectorrosaroso35@gmail.com" class="btn btn-primary">Email Me</a>
+                    <a href="https://github.com/Nark11" class="btn btn-outline-secondary">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
