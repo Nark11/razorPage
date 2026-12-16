@@ -1,0 +1,21 @@
+﻿@page "{id:int}"
+@model MyRazorPage.Pages.Users.EditModel
+@{
+}
+
+        <div class="card profile-card shadow-sm">
+            <div class="profile-banner"></div>
+            <div class="card-body">
+                <h2 class="text-center">Edit User</h2>
+                <hr/>
+                <form method="post">
+                    <div asp-validation-summary="All" class="text-danger"></div>
+                    <input asp-for="Input.Name" class="form-control mb-3"/>
+                    <input asp-for="Input.Email" class="form-control mb-3"/>
+                    <div class="d-flex gap-2 justify-content-center">
+                        <button class="btn btn-primary">Update</button>
+                        <a asp-page="Index" class="btn btn-outline-secondary">Cancel</a>
+                    </div>
+                </form>
+            </div>
+        </div>

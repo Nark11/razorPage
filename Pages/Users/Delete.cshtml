@@ -1,0 +1,17 @@
+﻿@page "{id:int}"
+@model MyRazorPage.Pages.Users.DeleteModel
+@{
+}
+
+        <div class="card profile-card shadow-sm">
+            <div class="profile-banner"></div>
+            <div class="card-body text-center">
+                <h2>Delete User</h2>
+                <hr/>
+                <p>Delete <strong>@Model.Target.Name</strong>?</p>
+                <form method="post">
+                    <button class="btn btn-danger">Yes, delete</button>
+                    <a asp-page="Index" class="btn btn-outline-secondary">Cancel</a>
+                </form>
+            </div>
+        </div>

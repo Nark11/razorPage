@@ -1,0 +1,24 @@
+﻿@page
+@model IndexModel
+<div class="card profile-card shadow-sm">
+    <div class="profile-banner"></div>
+    <div class="card-body">
+        <h2 class="text-center">Users</h2>
+        <hr/>
+        <div class="table-responsive">
+            <table class="table align-middle">
+                @foreach (var u in Model.Users)
+                {
+                    <tr>
+                        <td><strong>@u.Name</strong><br/><span class="text-muted">@u.Email</span></td>
+                        <td class="text-end">
+                            <a asp-page="Edit" asp-route-id="@u.Id" class="btn btn-sm btn-outline-secondary">Edit</a>
+                            <a asp-page="Delete" asp-route-id="@u.Id" class="btn btn-sm btn-danger">Delete</a>
+                        </td>
+                    </tr>
+                }
+            </table>
+        </div>
+        <div class="text-center"><a asp-page="Create" class="btn btn-primary">Add User</a></div>
+    </div>
+</div>

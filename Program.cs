@@ -1,7 +1,12 @@
+using Microsoft.EntityFrameworkCore;
+using MyRazorPage.Data;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddRazorPages();
+
+builder.Services.AddDbContext<AppDbContext>(o => o.UseSqlite("Data Source=users.db"));
 
 var app = builder.Build();
 
